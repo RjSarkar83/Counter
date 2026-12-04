@@ -1191,3 +1191,375 @@ body.av-mascot-focus .av-bottom-dock #av-orbit-btn {
   :root { --av-border: rgba(255, 255, 255, 0.55); --av-glass: rgba(8, 11, 18, 0.96); }
   body.av-mode-day { --av-border: rgba(11, 18, 32, 0.55); --av-glass: rgba(255, 255, 255, 0.98); }
 }
+
+/* ============================================================================
+   SEPARATED SPECS TAB (#build) — COUNTER SPECS vs OWL MASCOT SPECS
+   + BLACK Concept Brief Button & RED Mascot Guideline PDF Download Button
+   ============================================================================ */
+.av-spec-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.av-spec-head h2 {
+  margin: 6px 0 0 !important;
+  font-size: clamp(1.75rem, 3.2vw, 2.55rem) !important;
+  letter-spacing: -0.025em;
+  color: #111318;
+}
+.av-spec-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: #e3e6ec;
+  border: 1px solid rgba(17, 19, 24, 0.08);
+}
+.av-spec-switch button {
+  border: 0;
+  background: transparent;
+  color: #434b59;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 7px 15px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+.av-spec-switch button:hover {
+  color: #111318;
+}
+.av-spec-switch button.active {
+  background: #111318;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(17, 19, 24, 0.18);
+}
+
+/* Side-by-side Primary Download Action Row */
+.av-spec-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0 8px;
+}
+.av-spec-actions--top {
+  margin: 0 0 24px;
+}
+.av-btn-black,
+.av-btn-red {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px !important;
+  border-radius: 999px !important;
+  font-family: inherit;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  text-decoration: none !important;
+  cursor: pointer;
+  border: 1.5px solid transparent !important;
+  transition: transform 0.14s ease, background 0.16s ease, box-shadow 0.16s ease;
+  white-space: nowrap;
+}
+.av-btn-black {
+  background: #111318 !important;
+  color: #ffffff !important;
+  border-color: #111318 !important;
+  box-shadow: 0 4px 14px rgba(17, 19, 24, 0.22);
+}
+.av-btn-black:hover {
+  background: #232732 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(17, 19, 24, 0.28);
+}
+.av-btn-black:active {
+  transform: translateY(0);
+}
+.av-btn-red {
+  background: #c41a28 !important;
+  color: #ffffff !important;
+  border-color: #c41a28 !important;
+  box-shadow: 0 4px 14px rgba(196, 26, 40, 0.28);
+}
+.av-btn-red:hover {
+  background: #a51420 !important;
+  border-color: #a51420 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(196, 26, 40, 0.36);
+}
+.av-btn-red:active {
+  transform: translateY(0);
+}
+.av-btn-black:focus-visible,
+.av-btn-red:focus-visible {
+  outline: 2.5px solid #111318;
+  outline-offset: 3px;
+}
+
+/* Separated Spec Panels (01 Counter / 02 Owl Mascot) */
+.av-spec-panel {
+  background: #ffffff;
+  border: 1px solid rgba(17, 19, 24, 0.09);
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 24px rgba(17, 19, 24, 0.045);
+}
+.av-spec-panel[hidden] {
+  display: none !important;
+}
+.av-spec-panel--mascot {
+  border-top: 3px solid #c41a28;
+  background: linear-gradient(180deg, #fffdfb 0%, #ffffff 120px);
+}
+.av-spec-panel-hdr {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(17, 19, 24, 0.08);
+}
+.av-spec-panel-hdr--row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.av-spec-tag {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #111318;
+  background: #eef0f4;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.av-spec-tag--gold {
+  color: #7c580f;
+  background: #f8efd9;
+  border: 1px solid rgba(184, 134, 38, 0.28);
+}
+.av-spec-panel-hdr h3 {
+  margin: 0 !important;
+  font-size: clamp(1.18rem, 2vw, 1.5rem) !important;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #111318;
+}
+.av-spec-sub {
+  margin: 6px 0 0 !important;
+  font-size: 13.5px;
+  color: #5b6370;
+  line-height: 1.45;
+}
+.av-variant-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.av-variant-pills span {
+  font-size: 11.5px;
+  color: #2f3642;
+  background: #f4f5f7;
+  border: 1px solid rgba(17, 19, 24, 0.09);
+  padding: 6px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.av-variant-pills strong {
+  color: #111318;
+}
+
+#av-spec-counter .build-grid {
+  margin-top: 0 !important;
+}
+#av-spec-counter .specs,
+#av-spec-mascot .specs {
+  margin-top: 18px !important;
+  margin-bottom: 18px !important;
+}
+#av-counter-dim-slot .model-dimensions-info {
+  margin: 14px 0 0 !important;
+  padding: 14px 18px !important;
+  border-radius: 12px;
+  background: #f6f7f9;
+  border: 1px solid rgba(17, 19, 24, 0.07);
+}
+#av-counter-dim-slot .model-dimensions-info h3 {
+  font-size: 13.5px !important;
+  margin: 0 0 4px !important;
+  color: #111318;
+}
+#av-counter-dim-slot .model-dimensions-info p {
+  font-size: 12.5px !important;
+  margin: 0 !important;
+  color: #525b68;
+  line-height: 1.5;
+}
+
+/* Minimal BOQ Table inside Owl Mascot Specs */
+.av-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid rgba(17, 19, 24, 0.1);
+  border-radius: 14px;
+  margin: 18px 0;
+}
+.av-spec-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  display: table !important;
+  font-size: 12.5px;
+  text-align: left;
+  background: #ffffff;
+}
+.av-spec-table thead th {
+  background: #111318;
+  color: #e6e9ef;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 11px 14px;
+  white-space: nowrap;
+}
+.av-spec-table tbody td {
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(17, 19, 24, 0.065);
+  color: #272d38;
+  white-space: nowrap;
+}
+.av-spec-table tbody tr:nth-child(even) td {
+  background: #faf9f6;
+}
+.av-spec-table tfoot td {
+  padding: 11px 14px;
+  background: #f7f1e3;
+  color: #111318;
+  border-top: 1px solid rgba(184, 134, 38, 0.35);
+  white-space: nowrap;
+}
+.av-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+.av-buy-cut {
+  color: #0e7a4b !important;
+  font-weight: 600;
+}
+
+/* 4 Workshop Critical Rules */
+.av-rules-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+.av-rules-grid > div {
+  background: #f7f8fa;
+  border: 1px solid rgba(17, 19, 24, 0.08);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.av-rules-grid b {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #111318;
+  margin-bottom: 4px;
+}
+.av-rules-grid span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #525b68;
+}
+
+/* 9-Plate Lookbook Mini Index Strip */
+.av-plate-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 14px 0 8px;
+}
+.av-plate-strip span {
+  font-size: 11px;
+  font-weight: 500;
+  color: #2d3440;
+  background: #f2f3f6;
+  border: 1px solid rgba(17, 19, 24, 0.08);
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+.av-plate-strip b {
+  color: #c41a28;
+  font-weight: 700;
+  margin-right: 3px;
+}
+
+/* Subtle Download Toast */
+.av-spec-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(26px + var(--sab, 0px));
+  transform: translate(-50%, 16px);
+  background: #111318;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 999px;
+  box-shadow: 0 10px 28px rgba(17, 19, 24, 0.32);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 9999;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.av-spec-toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 960px) {
+  .av-rules-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .av-spec-panel {
+    padding: 18px 14px;
+    border-radius: 16px;
+  }
+  .av-rules-grid {
+    grid-template-columns: 1fr;
+  }
+  .av-spec-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .av-btn-black,
+  .av-btn-red {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+    padding: 13px 16px !important;
+  }
+}

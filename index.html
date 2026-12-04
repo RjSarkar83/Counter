@@ -15,7 +15,7 @@
   <link rel="icon" type="image/png" href="brand-logo.png">
   <link rel="apple-touch-icon" href="brand-logo.png">
   <link rel="stylesheet" href="style.css?v=red-dress-06">
-  <link rel="stylesheet" href="minimal-ui.css?v=owl-cgi-07">
+  <link rel="stylesheet" href="minimal-ui.css?v=owl-cgi-08">
 </head>
 <body class="av-studio-active">
   <header>
@@ -121,22 +121,127 @@
     </section>
 
     <section id="build" class="tab">
-      <span class="eyebrow">SCULPTURAL BY DESIGN. MODULAR BY NATURE.</span>
-      <h2>The architecture of possibility.</h2>
-      <div class="build-grid">
-        <article><b>01 / The floating halo</b><h3>A signature, not a signboard.</h3><p>A suspended elliptical ribbon frames the brand and brings the five divisions into a single visual gesture. Concealed warm 3000K LEDs define its inner edge.</p></article>
-        <article><b>02 / 60&quot; (5 ft) Floating Owl Mascot</b><h3>Proud clear neon + 1 ft levitating turntable.</h3><p>Positioned outside the inner plaza circle (+4920 mm Z) hovering exactly 1 ft (305 mm) above the limestone floor on a Ø1065 mm 360° turntable. Built with front &amp; back 8 mm cast black base sandwiching a proud +9.8 mm 12 mm clear frosted 3000K warm-white neon core, 3 mm brushed Silver ACP, 24K champagne Mirror Gold, warm-white opal neon eyes and solid non-lit deep crimson beak.</p></article>
-        <article><b>03 / Minimal CGI environment</b><h3>Real-time 24-hour solar sky.</h3><p>Physically balanced daylight &amp; twilight exposure automatically shifts with your local clock (or live 24h cycle preview), set on a serene honed warm-greige travertine plaza with curved architectural louver pavilion and low-profile 3000K bollards.</p></article>
-        <article><b>04 / Interactive material inspection</b><h3>Click &amp; grab any individual sheet.</h3><p>Touch any layer on the mascot to inspect exact mm dimensions, area (sf), weight (kg), kerf, adhesive &amp; LED specs — synced live to both the on-screen display card and the counter&apos;s 3D touchscreen tablet.</p></article>
+      <div class="av-spec-head">
+        <div>
+          <span class="eyebrow">PRODUCTION &amp; ARCHITECTURE SPECIFICATIONS</span>
+          <h2>Counter &amp; Owl Mascot Specs.</h2>
+        </div>
+        <div class="av-spec-switch" role="tablist" aria-label="Filter specification section">
+          <button type="button" class="active" data-spec-view="all" role="tab" aria-selected="true">All</button>
+          <button type="button" data-spec-view="counter" role="tab" aria-selected="false">Counter</button>
+          <button type="button" data-spec-view="mascot" role="tab" aria-selected="false">Owl Mascot</button>
+        </div>
       </div>
-      <div class="specs">
-        <div><strong>3200 × 1050 mm</strong><span>MAIN COUNTER ENVELOPE</span></div>
-        <div><strong>1524 × 992 mm</strong><span>60&quot; (5 FT) FLOATING OWL MASCOT</span></div>
-        <div><strong>12 mm Clear PMMA</strong><span>PROUD 3000K NEON CORE (+9.8 mm)</span></div>
-        <div><strong>Ø1065 mm · +1 ft</strong><span>LEVITATING TURNTABLE (305 mm GAP)</span></div>
+
+      <!-- Primary Download Actions: BLACK Concept Brief + RED Mascot Guideline PDF right beside it -->
+      <div class="av-spec-actions av-spec-actions--top">
+        <button type="button" class="av-btn-black" id="download">Download concept brief <span aria-hidden="true">↓</span></button>
+        <a class="av-btn-red" id="download-mascot-pdf" href="AV_Owl_9Plate_Masterpiece_Lookbook.pdf" download="AV_Owl_9Plate_Masterpiece_Lookbook.pdf" title="Download 9-Plate Owl Mascot Production Guideline &amp; Material System PDF">Mascot Production Guideline &amp; Material System <span aria-hidden="true">↓</span></a>
       </div>
-      <p class="note">Concept-stage dimensions only. Mascot dimensions dynamically scale from 24&quot; (610 mm) to 84&quot; (2134 mm). Floating base hovers 1 ft (305 mm) above plaza outside the inner circle. 24K Mirror Gold requires 3M VHB + neutral-cure silicone only (no solvent glues).</p>
-      <button class="outline" id="download">Download concept brief ↓</button>
+
+      <!-- SECTION 01: COUNTER ARCHITECTURE SPECS (SEPARATE) -->
+      <div class="av-spec-panel" id="av-spec-counter">
+        <div class="av-spec-panel-hdr">
+          <span class="av-spec-tag">01 · COUNTER SYSTEM</span>
+          <h3>Infinity Atelier — Exhibition Counter &amp; Plaza</h3>
+          <p class="av-spec-sub">Modular 5-bay display counter, overhead illuminated halo, and five circular division islands.</p>
+        </div>
+
+        <div class="build-grid">
+          <article><b>01 / Floating Halo</b><h3>Suspended ribbon.</h3><p>Elliptical overhead frame uniting all five divisions with concealed warm 3000K inner-edge LEDs.</p></article>
+          <article><b>02 / Table Drawers (01–05)</b><h3>Dedicated storage.</h3><p>01 Stationery · 02 Brand Kit · 03 Portfolio · 04 Blueprints · 05 Dispatch — pull-out acrylic fronts.</p></article>
+          <article><b>03 / Five Islands (A–E)</b><h3>Circular vitrines.</h3><p>Each Ø1360 mm pedestal with removable glass trays (Print, Sign, Craft, Finish, Build) &amp; 21 samples.</p></article>
+          <article><b>04 / 24h Solar Plaza</b><h3>Real-time daylight.</h3><p>Honed travertine plaza with curved louver pavilion, 3000K bollards &amp; automatic local-clock sky.</p></article>
+        </div>
+
+        <div class="specs">
+          <div><strong>3200 × 1050 mm</strong><span>MAIN COUNTERTOP (H: 1050 MM)</span></div>
+          <div><strong>3544 × 1164 mm</strong><span>HALO ENVELOPE (H: 2400 MM)</span></div>
+          <div><strong>Ø1360 × 1843 mm</strong><span>5 DIVISION ISLANDS (A–E)</span></div>
+          <div><strong>3040 × 820 mm</strong><span>PLINTH BASE (H: 120 MM)</span></div>
+        </div>
+
+        <div id="av-counter-dim-slot"></div>
+        <p class="note">Nominal concept dimensions rounded to nearest mm. Verify site measurements, halo rigging &amp; electrical routing prior to fabrication.</p>
+      </div>
+
+      <!-- SECTION 02: OWL MASCOT PRODUCTION SPECS (SEPARATE) -->
+      <div class="av-spec-panel av-spec-panel--mascot" id="av-spec-mascot">
+        <div class="av-spec-panel-hdr av-spec-panel-hdr--row">
+          <div>
+            <span class="av-spec-tag av-spec-tag--gold">02 · OWL MASCOT SYSTEM</span>
+            <h3>Owl Mascot — Illuminated 3D Production &amp; Material Specs</h3>
+            <p class="av-spec-sub">Clean breakdown for both the 48&quot; wall-mounted halo edition (<em>after_night_led_halo.png</em>) and 60&quot; floating 3D showcase.</p>
+          </div>
+          <div class="av-variant-pills">
+            <span><strong>48&quot; Wall</strong> · 1219 × 794 mm</span>
+            <span><strong>60&quot; 3D Live</strong> · 1524 × 992 mm</span>
+          </div>
+        </div>
+
+        <div class="specs av-specs-mascot-kpi">
+          <div><strong>48.0&quot; × 31.25&quot;</strong><span>WALL SIGN (60&quot; ON 3D TURNTABLE)</span></div>
+          <div><strong>6 Layers · 17 Pcs</strong><span>ACP + CAST ACRYLIC BUILD</span></div>
+          <div><strong>3000K · 4.1 m</strong><span>IP65 COB LED HALO (60W PSU)</span></div>
+          <div><strong>19.7 kg / Unit</strong><span>~52 MM WALL PROJECTION</span></div>
+        </div>
+
+        <div class="av-table-wrap">
+          <table class="av-spec-table" aria-label="Owl Mascot 48 inch Sheet Requirement and Bill of Materials">
+            <thead>
+              <tr>
+                <th>Material</th>
+                <th>Parts / Pc</th>
+                <th>1 Pc (Net)</th>
+                <th>3 Pcs (Net)</th>
+                <th>Sheet %</th>
+                <th>Recommended Buy (3 Mascots · 8×4 ft)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><i class="av-dot" style="background:#8a93a0"></i><strong>3 mm Brushed Silver ACP</strong></td><td>3 (S1–S3)</td><td>5.66 sf</td><td>16.97 sf</td><td>53.0%</td><td>1 Full Sheet (8×4 ft)</td></tr>
+              <tr><td><i class="av-dot" style="background:#111318"></i><strong>8 mm Jet Black Acrylic</strong></td><td>1 (BASE)</td><td>8.09 sf</td><td>24.27 sf</td><td>75.7%</td><td>1 Full Sheet (8×4 ft)</td></tr>
+              <tr><td><i class="av-dot" style="background:#434b59"></i><strong>3 mm Jet Black Overlay</strong></td><td>3 (B1, B2*)</td><td>1.14 sf</td><td>3.41 sf</td><td>10.6%</td><td class="av-buy-cut">Cut Piece 68&quot; × 12&quot;</td></tr>
+              <tr><td><i class="av-dot" style="background:#1684b2"></i><strong>10 mm Clear Acrylic Halo</strong></td><td>1 (C1)</td><td>7.92 sf</td><td>23.77 sf</td><td>74.2%</td><td>1 Full Sheet (8×4 ft)</td></tr>
+              <tr><td><i class="av-dot" style="background:#b88626"></i><strong>3 mm 24K Mirror Gold</strong></td><td>4 (G1–G4)</td><td>0.63 sf</td><td>1.90 sf</td><td>5.9%</td><td class="av-buy-cut">Cut Piece 32&quot; × 22&quot;</td></tr>
+              <tr><td><i class="av-dot" style="background:#c41a28"></i><strong>3 mm Gloss Ruby Red</strong></td><td>3 (R1–R3)</td><td>0.46 sf</td><td>1.39 sf</td><td>4.3%</td><td class="av-buy-cut">Cut Piece 22&quot; × 19&quot;</td></tr>
+              <tr><td><i class="av-dot" style="background:#cbd2dc;border:1px solid #8a93a0"></i><strong>3 mm White Eye Dots</strong></td><td>2 (W1L/R)</td><td>0.02 sf</td><td>0.06 sf</td><td>0.2%</td><td>Shop Offcut 11&quot; × 3&quot;</td></tr>
+              <tr><td><i class="av-dot" style="background:#e5a52c"></i><strong>3000K COB LED + 60W PSU</strong></td><td>1 Loop + PSU</td><td>4.1 m</td><td>12.3 m</td><td>—</td><td>3× 5 m Reels + 3× MeanWell PSU</td></tr>
+              <tr><td><i class="av-dot" style="background:#646e7d"></i><strong>SS-304 Wall Standoffs</strong></td><td>4× M6×25</td><td>4 pcs</td><td>12 pcs</td><td>—</td><td>12× Studs + Anchors (25 mm gap)</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td><strong>TOTAL · 19.7 kg / unit</strong></td><td><strong>17 Parts</strong></td><td><strong>23.92 sf</strong></td><td><strong>71.77 sf</strong></td><td><strong>75.7% pk</strong></td><td><strong>3 Full Sheets + 3 Cut Pieces</strong></td></tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="av-rules-grid">
+          <div><b>01 · Mirror Gold Glue</b><span>3M VHB + Neutral-Cure Silicone ONLY (no acidic glue).</span></div>
+          <div><b>02 · ACP Grain Lock</b><span>Cut all S1–S3 panels at 0° / 180° parallel only.</span></div>
+          <div><b>03 · Clear Halo Inset</b><span>C1 inset −4 mm behind base; sandblasted edge.</span></div>
+          <div><b>04 · 3D Turntable</b><span>Live showcase: 60&quot; (5 ft), Ø1065 mm, +305 mm hover.</span></div>
+        </div>
+
+        <div class="av-plate-strip" aria-label="9-Plate PDF Lookbook Contents">
+          <span><b>01</b> Overview</span>
+          <span><b>02</b> Brand</span>
+          <span><b>03</b> Sheet BOQ</span>
+          <span><b>04</b> Silver ACP</span>
+          <span><b>05</b> Black Base</span>
+          <span><b>06</b> Clear Neon</span>
+          <span><b>07</b> Mirror Gold</span>
+          <span><b>08</b> Ruby Red</span>
+          <span><b>09</b> Assembly</span>
+        </div>
+
+        <p class="note">*B2L/B2R eye orbs smart-nest inside B1 hollow cutouts. Unit weight is 19.7 kg with 10 mm clear halo (17.9 kg with 8 mm, 10.3 kg non-lit). 3D showcase dynamically scales 24&quot;–84&quot;.</p>
+      </div>
+
+      <!-- Bottom Mirror Action Bar (easy access after reading full specs) -->
+      <div class="av-spec-actions">
+        <button type="button" class="av-btn-black" id="download-bottom">Download concept brief <span aria-hidden="true">↓</span></button>
+        <a class="av-btn-red" id="download-mascot-pdf-bottom" href="AV_Owl_9Plate_Masterpiece_Lookbook.pdf" download="AV_Owl_9Plate_Masterpiece_Lookbook.pdf">Mascot Production Guideline &amp; Material System <span aria-hidden="true">↓</span></a>
+      </div>
     </section>
 
     <section class="bottom-strip">
@@ -451,6 +556,6 @@
     </form>
   </dialog>
 
-  <script type="module" src="app.js?v=owl-cgi-07"></script>
+  <script type="module" src="app.js?v=owl-cgi-08"></script>
 </body>
 </html>
