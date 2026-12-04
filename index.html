@@ -1,1 +1,456 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#eceff2"><title>ArtViSiON — The Living Portfolio / Immersive Display World</title><link rel="icon" type="image/png" href="brand-logo.png"><link rel="apple-touch-icon" href="brand-logo.png"><link rel="stylesheet" href="style.css?v=red-dress-06"></head><body><header><a class="brand" href="#" aria-label="ArtViSiON home"><img src="brand-logo.png" alt="ArtViSiON original logo"><span class="brand-wordmark">ArtViSi<b>ON</b><small>PRODUCTION DESIGN</small></span></a><nav><button class="active" data-tab="studio">The atelier</button><button data-tab="services">Services & products</button><button data-tab="build">Design details</button></nav><button class="outline" id="brief">Start a project ↗</button></header><main><section class="intro"><div><div class="eyebrow"><i></i> THE NEXT CHAPTER OF DISPLAY</div><h1>Not just a counter.<br>A world of <em>possibilities.</em></h1><p>Five disciplines. One sculptural experience.<br>Explore the ArtViSiON Infinity Atelier.</p></div><div class="edition">CONCEPT Nº 02<span>INFINITY<br>ATELIER</span><small>INDORE, INDIA · EST. 2014</small></div></section><section id="studio" class="tab active"><div class="workspace"><div class="stage-top"><span class="live"><i></i> INTERACTIVE 3D EXPERIENCE</span><span class="material-name">01 / CHAMPAGNE & OBSIDIAN</span><button id="fullscreen" title="Expand view">⛶</button></div><div id="viewport"><div id="loading">Assembling your atelier…</div></div><div class="environment-toggle"><button id="showroom" class="selected">◎ Full environment</button><button id="counterOnly">◇ Counter only</button><button id="cinema">⛶ Cinema</button></div><div class="stage-label"><span>ARTVISION / THE LIVING PORTFOLIO</span><strong>The Cabinet of Possibilities.</strong><small>An immersive miniature universe of ideas & making.</small></div><div class="view-controls"><button data-view="perspective" class="selected">Perspective</button><button data-view="front">Front</button><button data-view="top">Plan</button><span></span><button id="rotate" class="selected">↻ Auto orbit</button><button id="explode">◇ Explode</button><button id="dimension">↔ Dimensions</button></div><div class="stage-bottom"><span>↔ Drag to orbit <b>·</b> Scroll to zoom <b>·</b> Click a model or select a division</span><span>CONCEPT VISUALIZATION / NOT FOR FABRICATION</span></div><div class="dimensions hidden">All sizes in mm · Nominal assembled 3D model · Not for fabrication</div></div><aside><div class="aside-head"><span class="eyebrow">CURATE YOUR EXPERIENCE</span><span>01—05</span></div><h2>Enter a world.<br>Discover the detail.</h2><div id="divisions"></div><div class="finish"><label>THE MATERIAL PALETTE</label><div class="swatches"><button class="swatch selected" data-finish="0" style="--sw:#b89b71" title="Champagne & obsidian"></button><button class="swatch" data-finish="1" style="--sw:#e0dbcf" title="Porcelain & bronze"></button><button class="swatch" data-finish="2" style="--sw:#76918b" title="Sage & graphite"></button><span id="finishName">Champagne<br><small>& obsidian</small></span></div></div><button class="explore" id="explore">Explore Advertising <span>↗</span></button></aside></section><section id="services" class="tab"><div class="section-heading"><div><span class="eyebrow">IDEA → IDENTITY → EXPERIENCE → EXECUTION</span><h2>Your vision. Our entire toolkit.</h2></div><input id="search" placeholder="Search services & products…" aria-label="Search services and products"></div><div class="filters" id="filters"></div><div id="cards"></div></section><section id="build" class="tab"><span class="eyebrow">SCULPTURAL BY DESIGN. MODULAR BY NATURE.</span><h2>The architecture of possibility.</h2><div class="build-grid"><article><b>01 / The floating halo</b><h3>A signature, not a signboard.</h3><p>A suspended elliptical ribbon frames the brand and brings the five divisions into a single visual gesture. Concealed warm LEDs define its inner edge.</p></article><article><b>02 / The sample gallery</b><h3>Small objects. Big stories.</h3><p>Five individually lit display chambers showcase physical print, signage, craft, spatial and fabrication samples. Digital services live in the central touch console.</p></article><article><b>03 / The material story</b><h3>Quiet luxury. Real materials.</h3><p>Graphite powder-coated steel structure, satin metallic cladding, engineered stone top and removable clear display enclosures. Finish selections are conceptual.</p></article><article><b>04 / The build logic</b><h3>Designed to come apart.</h3><p>Five demountable modules, a removable overhead assembly, rear service access and segregated low-voltage cable routes. Structural fixing and stability require engineering review.</p></article></div><div class="specs"><div><strong>3200 mm</strong><span>OVERALL WIDTH</span></div><div><strong>1050 mm</strong><span>OVERALL DEPTH</span></div><div><strong>1050 mm</strong><span>COUNTER HEIGHT</span></div><div><strong>3544 × 1164 × 2400</strong><span>OVERALL HALO ENVELOPE · MM</span></div></div><p class="note">Concept-stage dimensions only. Verify space, accessibility, reach, glass specification, electrical loads and structural stability with your fabricator before production. Halo support and anchorage are not engineered in this visualization. The original 21-product catalogue is represented by concept miniature models in the main counter and glass drawers.</p><button class="outline" id="download">Download concept brief ↓</button></section><section class="bottom-strip"><div><strong>05</strong><span>CONNECTED DIVISIONS</span></div><div><strong>28</strong><span>SPECIALIST SERVICES</span></div><div><strong>21</strong><span>DISPLAY PRODUCTS</span></div><div class="statement">From the first spark.<br><em>To the final finish.</em></div><span class="seal">A↗<small>ARTVISION<br>ATELIER</small></span></section></main><footer><span>ArtViSiON · Production Design</span><span>YOUR VISION, OUR CREATION.</span><span>Concept 02 / 2026</span></footer><dialog id="modal"><button id="close">✕</button><span class="eyebrow">LET’S MAKE SOMETHING EXTRAORDINARY</span><h2>Your next big idea<br>starts here.</h2><form id="projectForm"><label>Your name<input name="name" required placeholder="Name / company"></label><label>What are you imagining?<textarea name="message" required placeholder="Tell us about your project, space, timeline and budget…"></textarea></label><button class="explore">Save project brief <span>↓</span></button><p>Your brief downloads locally. No information is sent to a server.</p></form></dialog><script type="module" src="app.js?v=red-dress-06"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
+  <meta name="theme-color" content="#0d1320">
+  <meta name="color-scheme" content="dark light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ArtViSiON 3D">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="ArtViSiON Infinity Atelier — Interactive 3D Exhibition Counter &amp; 60-inch (5 ft) Floating Double-Sided Owl Mascot with 3000K Warm White Neon.">
+  <title>ArtViSiON — Infinity Atelier &amp; 3D Owl Mascot</title>
+  <link rel="icon" type="image/png" href="brand-logo.png">
+  <link rel="apple-touch-icon" href="brand-logo.png">
+  <link rel="stylesheet" href="style.css?v=red-dress-06">
+  <link rel="stylesheet" href="minimal-ui.css?v=owl-cgi-07">
+</head>
+<body class="av-studio-active">
+  <header>
+    <a class="brand" href="#" aria-label="ArtViSiON home">
+      <img src="brand-logo.png" alt="ArtViSiON original logo">
+      <span class="brand-wordmark">ArtViSi<b>ON</b><small>INFINITY ATELIER · 5 FT OWL</small></span>
+    </a>
+    <nav>
+      <button class="active" data-tab="studio">Studio</button>
+      <button data-tab="services">Catalogue</button>
+      <button data-tab="build">Specs</button>
+    </nav>
+    <div class="av-hdr-right">
+      <button class="av-clock-chip" id="av-clock-btn" title="Click to toggle smooth 24h Day–Night cycle preview">
+        <i class="av-clock-dot"></i>
+        <span id="av-clock-time">--:--</span>
+        <span class="phase" id="av-clock-phase">LIVE</span>
+      </button>
+      <div class="av-tod-group" role="group" aria-label="Time of day">
+        <button class="av-tod-btn active" data-av-tod="auto" title="Automatic real-time local Day/Night shift">Auto</button>
+        <button class="av-tod-btn" data-av-tod="day" title="Natural Daylight (11:30)">☀</button>
+        <button class="av-tod-btn" data-av-tod="sunset" title="Golden Sunset (18:10)">◒</button>
+        <button class="av-tod-btn" data-av-tod="night" title="Night Plaza (21:30)">☾</button>
+      </div>
+      <button class="av-icon-pill" id="av-fs-btn" title="Fullscreen">⛶</button>
+      <button class="outline" id="brief">Start project ↗</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <div class="eyebrow"><i></i> THE NEXT CHAPTER OF DISPLAY</div>
+        <h1>Not just a counter.<br>A world of <em>possibilities.</em></h1>
+        <p>Five disciplines. One sculptural experience.<br>Explore the ArtViSiON Infinity Atelier.</p>
+      </div>
+      <div class="edition">CONCEPT Nº 02<span>INFINITY<br>ATELIER</span><small>INDORE, INDIA · EST. 2014</small></div>
+    </section>
+
+    <section id="studio" class="tab active">
+      <div class="workspace">
+        <div class="stage-top">
+          <span class="live"><i></i> INTERACTIVE 3D EXPERIENCE</span>
+          <span class="material-name">01 / SIGNATURE RED &amp; SILVER</span>
+          <button id="fullscreen" title="Expand view">⛶</button>
+        </div>
+
+        <div id="viewport"><div id="loading">Preparing architectural plaza &amp; 3D Owl Mascot…</div></div>
+
+        <div class="environment-toggle">
+          <button id="showroom" class="selected">◎ Full environment</button>
+          <button id="counterOnly">◇ Counter only</button>
+          <button id="cinema">⛶ Cinema</button>
+        </div>
+        <div class="stage-label">
+          <span>ARTVISION / THE LIVING PORTFOLIO</span>
+          <strong>The Cabinet of Possibilities.</strong>
+          <small>An immersive miniature universe of ideas &amp; making.</small>
+        </div>
+        <div class="view-controls">
+          <button data-view="perspective" class="selected">Perspective</button>
+          <button data-view="front">Front</button>
+          <button data-view="top">Plan</button>
+          <span></span>
+          <button id="rotate" class="selected">↻ Auto orbit</button>
+          <button id="explode">◇ Explode</button>
+          <button id="dimension">↔ Dimensions</button>
+        </div>
+        <div class="stage-bottom">
+          <span>↔ Drag to orbit · Click mascot for material properties · Grab layers</span>
+          <span>CONCEPT VISUALIZATION</span>
+        </div>
+        <div class="dimensions hidden">All sizes in mm · Nominal assembled 3D model</div>
+      </div>
+
+      <aside>
+        <div class="aside-head"><span class="eyebrow">CURATE YOUR EXPERIENCE</span><span>01—05</span></div>
+        <h2>Enter a world.<br>Discover the detail.</h2>
+        <div id="divisions"></div>
+        <div class="finish">
+          <label>THE MATERIAL PALETTE</label>
+          <div class="swatches">
+            <button class="swatch selected" data-finish="0" style="--sw:#c4cbd4" title="Signature red &amp; silver"></button>
+            <button class="swatch" data-finish="1" style="--sw:#e0dbcf" title="Arctic white &amp; graphite"></button>
+            <button class="swatch" data-finish="2" style="--sw:#76918b" title="Sage &amp; graphite"></button>
+            <span id="finishName">Signature red<br><small>&amp; silver</small></span>
+          </div>
+        </div>
+        <button class="explore" id="explore">Explore Advertising <span>↗</span></button>
+      </aside>
+    </section>
+
+    <section id="services" class="tab">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">IDEA → IDENTITY → EXPERIENCE → EXECUTION</span>
+          <h2>Your vision. Our entire toolkit.</h2>
+        </div>
+        <input id="search" placeholder="Search services &amp; products…" aria-label="Search services and products">
+      </div>
+      <div class="filters" id="filters"></div>
+      <div id="cards"></div>
+    </section>
+
+    <section id="build" class="tab">
+      <span class="eyebrow">SCULPTURAL BY DESIGN. MODULAR BY NATURE.</span>
+      <h2>The architecture of possibility.</h2>
+      <div class="build-grid">
+        <article><b>01 / The floating halo</b><h3>A signature, not a signboard.</h3><p>A suspended elliptical ribbon frames the brand and brings the five divisions into a single visual gesture. Concealed warm 3000K LEDs define its inner edge.</p></article>
+        <article><b>02 / 60&quot; (5 ft) Floating Owl Mascot</b><h3>Proud clear neon + 1 ft levitating turntable.</h3><p>Positioned outside the inner plaza circle (+4920 mm Z) hovering exactly 1 ft (305 mm) above the limestone floor on a Ø1065 mm 360° turntable. Built with front &amp; back 8 mm cast black base sandwiching a proud +9.8 mm 12 mm clear frosted 3000K warm-white neon core, 3 mm brushed Silver ACP, 24K champagne Mirror Gold, warm-white opal neon eyes and solid non-lit deep crimson beak.</p></article>
+        <article><b>03 / Minimal CGI environment</b><h3>Real-time 24-hour solar sky.</h3><p>Physically balanced daylight &amp; twilight exposure automatically shifts with your local clock (or live 24h cycle preview), set on a serene honed warm-greige travertine plaza with curved architectural louver pavilion and low-profile 3000K bollards.</p></article>
+        <article><b>04 / Interactive material inspection</b><h3>Click &amp; grab any individual sheet.</h3><p>Touch any layer on the mascot to inspect exact mm dimensions, area (sf), weight (kg), kerf, adhesive &amp; LED specs — synced live to both the on-screen display card and the counter&apos;s 3D touchscreen tablet.</p></article>
+      </div>
+      <div class="specs">
+        <div><strong>3200 × 1050 mm</strong><span>MAIN COUNTER ENVELOPE</span></div>
+        <div><strong>1524 × 992 mm</strong><span>60&quot; (5 FT) FLOATING OWL MASCOT</span></div>
+        <div><strong>12 mm Clear PMMA</strong><span>PROUD 3000K NEON CORE (+9.8 mm)</span></div>
+        <div><strong>Ø1065 mm · +1 ft</strong><span>LEVITATING TURNTABLE (305 mm GAP)</span></div>
+      </div>
+      <p class="note">Concept-stage dimensions only. Mascot dimensions dynamically scale from 24&quot; (610 mm) to 84&quot; (2134 mm). Floating base hovers 1 ft (305 mm) above plaza outside the inner circle. 24K Mirror Gold requires 3M VHB + neutral-cure silicone only (no solvent glues).</p>
+      <button class="outline" id="download">Download concept brief ↓</button>
+    </section>
+
+    <section class="bottom-strip">
+      <div><strong>05</strong><span>CONNECTED DIVISIONS</span></div>
+      <div><strong>28</strong><span>SPECIALIST SERVICES</span></div>
+      <div><strong>21</strong><span>DISPLAY PRODUCTS</span></div>
+      <div class="statement">From the first spark.<br><em>To the final finish.</em></div>
+      <span class="seal">A↗<small>ARTVISION<br>ATELIER</small></span>
+    </section>
+  </main>
+
+  <footer>
+    <span>ArtViSiON · Production Design</span>
+    <span>YOUR VISION, OUR CREATION.</span>
+    <span>Concept 02 / 2026</span>
+  </footer>
+
+  <!-- Minimal Floating 3D HUD -->
+  <canvas id="av-fx-canvas"></canvas>
+  <div class="av-layer-tags" id="av-layer-tags"></div>
+
+  <!-- BIG Prominent BACK Button (visible whenever Mascot is selected / exclusive focus mode!) -->
+  <button class="av-back-btn" id="av-back-btn" type="button" aria-label="Back to full scene reset and live orbit">
+    <span class="av-back-arrow" aria-hidden="true">←</span>
+    <span class="av-back-copy">
+      <span class="av-back-title">BACK</span>
+      <span class="av-back-sub">Reset · Orbit Full View</span>
+    </span>
+  </button>
+
+  <button class="av-exit-fs" id="av-exit-fs" type="button" aria-label="Exit fullscreen">✕ Exit Fullscreen</button>
+
+  <div class="av-mood-pill" id="av-mood-pill" role="status" aria-live="polite">
+    <span id="av-mood-ico">🦉</span>
+    <span id="av-mood-txt"><b>Live Showcase</b> · Click / Tap Floating Mascot to Lock &amp; Inspect</span>
+  </div>
+
+  <!-- Interactive Material Property Display Card (appears automatically when touching/grabbing mascot!) -->
+  <section class="av-prop-card" id="av-prop-card" aria-label="Mascot &amp; Material Properties">
+    <div class="av-prop-top">
+      <div class="av-prop-swatch" id="av-p-swatch" style="background:#e6192a"></div>
+      <div class="av-prop-head">
+        <div class="av-prop-badges">
+          <span class="av-code-badge" id="av-p-code">AV-OWL</span>
+          <span class="av-side-badge" id="av-p-side">DOUBLE-SIDED</span>
+        </div>
+        <div class="av-prop-title" id="av-p-name">ArtViSiON 60&quot; (5 ft) Floating Owl Mascot</div>
+        <div class="av-prop-sub" id="av-p-cat">Tap or grab any layer to inspect</div>
+      </div>
+      <button class="av-prop-close" id="av-p-close" title="Close display card">✕</button>
+    </div>
+    <div class="av-prop-body">
+      <div class="av-tablet-sync">● SYNCED LIVE TO COUNTER 3D DISPLAY SCREEN</div>
+      <div class="av-kpi-grid">
+        <div class="av-kpi"><small>Size (W × H)</small><strong id="av-p-wh">992.3 × 1524.0 mm</strong></div>
+        <div class="av-kpi"><small>Thickness</small><strong id="av-p-thk">36.0 mm</strong></div>
+        <div class="av-kpi"><small>Net Area</small><strong id="av-p-area">37.2 sf</strong></div>
+        <div class="av-kpi"><small>Weight</small><strong id="av-p-wt">22.8 kg</strong></div>
+      </div>
+
+      <div class="av-pull-box" id="av-pull-box" style="display:none">
+        <div class="av-sec-label" style="margin:0">
+          <span>✋ Pull Layer Out (Drag 3D or Slide)</span>
+          <span class="val" id="av-p-pullval">0%</span>
+        </div>
+        <input type="range" id="av-p-pullslider" min="0" max="150" step="2" value="0">
+        <div class="av-pull-actions">
+          <button class="av-mini-btn accent" id="av-p-pulltoggle">↗ Slide Out</button>
+          <button class="av-mini-btn" id="av-p-resetall">↺ Put Back All</button>
+        </div>
+      </div>
+
+      <div class="av-spec-rows">
+        <div class="av-srow"><span>Material</span><b id="av-p-mat">—</b></div>
+        <div class="av-srow"><span>Finish</span><b id="av-p-fin">—</b></div>
+        <div class="av-srow"><span>LED Status</span><b id="av-p-led">—</b></div>
+        <div class="av-srow"><span>Sheet Spec</span><b id="av-p-sheet">—</b></div>
+        <div class="av-srow"><span>CNC / Kerf</span><b id="av-p-kerf">—</b></div>
+        <div class="av-srow"><span>Fixing</span><b id="av-p-fix">—</b></div>
+        <div class="av-srow"><span>Qty / Batch</span><b id="av-p-qty">—</b></div>
+      </div>
+
+      <div class="av-prop-note" id="av-p-note"></div>
+
+      <div>
+        <div class="av-sec-label" style="margin-bottom:4px"><span>Quick Pick Layer (16 Parts)</span><button class="av-mini-btn" id="av-p-summary-btn" style="flex:0;padding:2px 7px;font-size:9px">Full Mascot</button></div>
+        <div class="av-mat-strip" id="av-mat-strip"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="av-tickle-meter" id="av-tickle-meter">
+    <span style="font-size:12px">🤣</span>
+    <div class="av-tickle-track"><div class="av-tickle-fill" id="av-tickle-fill"></div></div>
+    <span style="font-size:8px;letter-spacing:.08em;opacity:.75">TICKLE</span>
+  </div>
+
+  <div class="av-bottom-dock" id="av-bottom-dock" role="toolbar" aria-label="3D view controls">
+    <button class="av-dock-btn active" data-av-cam="hero" title="3/4 Hero view">3/4</button>
+    <button class="av-dock-btn" data-av-cam="front" title="Front elevation">Front</button>
+    <button class="av-dock-btn primary-owl" data-av-cam="mascot" title="Select &amp; Focus 60&quot; (5 ft) Floating Owl Mascot">🦉 Mascot</button>
+    <button class="av-dock-btn" data-av-cam="side" title="Side profile — see Clear Acrylic Neon Core between Front &amp; Back">Side</button>
+    <button class="av-dock-btn" data-av-cam="back" title="Rear mirror view">Back</button>
+    <span class="av-dock-sep"></span>
+    <button class="av-dock-btn" id="av-grab-btn" title="Grab &amp; pull individual material sheets directly in 3D (or hold Shift+drag)">✋ Grab</button>
+    <button class="av-dock-btn active" id="av-spin-btn" title="Toggle Mascot round turntable spin">↻ Spin</button>
+    <button class="av-dock-btn" id="av-explode-btn" title="Explode Counter + Double-Sided Mascot layers">◇ Explode</button>
+    <button class="av-dock-btn active live-orbit" id="av-orbit-btn" title="Live continuous showcase orbit">◎ Orbit</button>
+    <button class="av-dock-btn" id="av-dock-reset" title="Reset view, layers, size, drawers &amp; lighting">↺ Reset</button>
+    <span class="av-dock-sep"></span>
+    <button class="av-dock-btn" id="av-drawer-btn" aria-expanded="false" aria-controls="av-drawer" title="Open Mascot, Environment &amp; Counter controls">☰ Controls</button>
+  </div>
+
+  <!-- Collapsible Slide-Over Glass Drawer (hidden by default) -->
+  <section class="av-drawer" id="av-drawer" aria-label="Atelier &amp; Mascot Controls">
+    <div class="av-drawer-hdr">
+      <div class="av-drawer-tabs">
+        <button class="av-dtab active" data-av-dtab="mascot">🦉 Mascot</button>
+        <button class="av-dtab" data-av-dtab="sky">🌤️ Sky</button>
+        <button class="av-dtab" data-av-dtab="counter">🏛️ Counter</button>
+      </div>
+      <button class="av-drawer-close" id="av-drawer-close" aria-label="Close controls">✕</button>
+    </div>
+
+    <div class="av-drawer-body">
+      <!-- MASCOT TAB -->
+      <div class="av-drawer-pane active" data-av-dpane="mascot">
+        <div>
+          <div class="av-sec-label"><span>Expressions &amp; Acting</span><span class="val" id="av-val-mood">Alive</span></div>
+          <div class="av-chip-grid" id="av-mood-grid">
+            <button class="av-chip active" data-mood="idle">✨ Alive</button>
+            <button class="av-chip" data-mood="happy">😊 Happy</button>
+            <button class="av-chip" data-mood="dance">💃 Dance</button>
+            <button class="av-chip" data-mood="tickle">🤣 Tickle</button>
+            <button class="av-chip" data-mood="shy">🥰 Shy</button>
+            <button class="av-chip" data-mood="scared">😱 Scared</button>
+            <button class="av-chip" data-mood="wave">👋 Wave</button>
+            <button class="av-chip" data-mood="walk">🚶 Walk</button>
+            <button class="av-chip" data-mood="love">😍 Love</button>
+            <button class="av-chip" data-mood="wink">😉 Wink</button>
+            <button class="av-chip" data-mood="sleepy">😴 Sleepy</button>
+            <button class="av-chip" data-mood="run">🏃 Run Away</button>
+          </div>
+        </div>
+
+        <div class="av-slider-row">
+          <div class="av-sec-label"><span>Mascot Height (Size)</span><span class="val" id="av-val-size">60&quot; (5 ft) · 1524 mm</span></div>
+          <input type="range" id="av-size-slider" min="24" max="84" step="2" value="60">
+        </div>
+
+        <div class="av-slider-row">
+          <div class="av-sec-label"><span>Mascot Layer Explode</span><span class="val" id="av-val-mexp">0%</span></div>
+          <input type="range" id="av-mexp-slider" min="0" max="100" step="1" value="0">
+        </div>
+
+        <div class="av-slider-row">
+          <div class="av-sec-label"><span>Clear Acrylic Neon &amp; Eye Glow</span><span class="val" id="av-val-rglow">115%</span></div>
+          <input type="range" id="av-rglow-slider" min="0" max="200" step="5" value="115">
+        </div>
+
+        <div>
+          <div class="av-sec-label"><span>Clear Acrylic Neon Tone</span></div>
+          <div class="av-chip-grid four" id="av-halo-grid">
+            <button class="av-chip active" data-halo="warm">🤍 3000K</button>
+            <button class="av-chip" data-halo="gold">🟡 Gold</button>
+            <button class="av-chip" data-halo="pure">❄️ 5000K</button>
+            <button class="av-chip" data-halo="red">🔴 Red</button>
+          </div>
+        </div>
+
+        <div class="av-slider-row">
+          <div class="av-sec-label"><span>Turntable Spin Speed</span><span class="val" id="av-val-speed">0.50×</span></div>
+          <input type="range" id="av-speed-slider" min="0" max="200" step="5" value="50">
+        </div>
+
+        <div class="av-chip-grid two">
+          <button class="av-chip active" id="av-walk-toggle">🦶 Walk: ON</button>
+          <button class="av-chip active" id="av-sfx-toggle">🔊 Sound: ON</button>
+        </div>
+
+        <div class="av-chip-grid two">
+          <button class="av-chip" id="av-open-props-btn">📋 Show Specs Card</button>
+          <button class="av-chip" id="av-reset-pulls-btn">↺ Reset Pulled</button>
+        </div>
+
+        <div class="av-hint-box">
+          <b>Interaction Guide:</b><br>
+          👀 <b>Mouse move</b> → eyes track cursor (front &amp; back)<br>
+          👆 <b>Click any part</b> → live specs on screen &amp; counter tablet<br>
+          ✋ <b>Grab button</b> (or <b>Shift+Drag</b>) → pull individual sheets out!<br>
+          🤍 <b>Eyes &amp; Proud Clear Lip</b> = 3000K warm white neon · <b>Beak</b> LED OFF.
+        </div>
+      </div>
+
+      <!-- SKY & NATURAL ENVIRONMENT TAB -->
+      <div class="av-drawer-pane" data-av-dpane="sky">
+        <div>
+          <div class="av-sec-label"><span>Day–Night Lighting Mode</span><span class="val" id="av-val-phase">Live Clock</span></div>
+          <div class="av-chip-grid two">
+            <button class="av-chip active" id="av-sky-live">🕒 Auto Live Clock</button>
+            <button class="av-chip" id="av-sky-cycle">▶ 24h Auto Shift</button>
+          </div>
+        </div>
+
+        <div class="av-slider-row">
+          <div class="av-sec-label"><span>Solar Hour (00:00 – 23:55)</span><span class="val" id="av-val-hour">12:00</span></div>
+          <input type="range" id="av-hour-slider" min="0" max="1435" step="5" value="720">
+        </div>
+
+        <div>
+          <div class="av-sec-label"><span>Quick Natural Time Presets</span></div>
+          <div class="av-chip-grid">
+            <button class="av-chip" data-av-hour="385">🌅 Dawn</button>
+            <button class="av-chip" data-av-hour="570">🌤️ Morning</button>
+            <button class="av-chip" data-av-hour="750">☀️ Midday</button>
+            <button class="av-chip" data-av-hour="1010">🌇 Golden</button>
+            <button class="av-chip" data-av-hour="1100">🌆 Sunset</button>
+            <button class="av-chip" data-av-hour="1290">🌙 Night</button>
+          </div>
+        </div>
+
+        <div class="av-slider-row">
+          <div class="av-sec-label"><span>Natural Exposure Balance</span><span class="val" id="av-val-exp">100%</span></div>
+          <input type="range" id="av-exp-slider" min="70" max="125" step="2" value="100">
+        </div>
+
+        <div class="av-hint-box">
+          <b>Real-Time Solar Environment:</b><br>
+          Automatically reads your device time aur real sun/moon arc, drifting clouds, atmospheric Rayleigh horizon, travertine stone bounce, plaza bollards aur LEDs ko smoothly shift karta hai — natural photographic brightness ke saath.
+        </div>
+      </div>
+
+      <!-- COUNTER TAB -->
+      <div class="av-drawer-pane" data-av-dpane="counter">
+        <div>
+          <div class="av-sec-label"><span>Scene Stage</span></div>
+          <div class="av-chip-grid">
+            <button class="av-chip active" data-av-stage="full">Full Plaza</button>
+            <button class="av-chip" data-av-stage="counter">Counter Only</button>
+            <button class="av-chip" data-av-stage="cinema">Cinema</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="av-sec-label"><span>Material Palette</span></div>
+          <div class="av-chip-grid">
+            <button class="av-chip active" data-av-finish="0">Red &amp; Silver</button>
+            <button class="av-chip" data-av-finish="1">Arctic White</button>
+            <button class="av-chip" data-av-finish="2">Sage &amp; Dark</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="av-sec-label"><span>Assembly &amp; Specs</span></div>
+          <div class="av-chip-grid two">
+            <button class="av-chip" id="av-cnt-explode">◇ Explode All</button>
+            <button class="av-chip" id="av-cnt-dims">↔ Dimensions</button>
+          </div>
+        </div>
+
+        <div class="av-slider-row">
+          <div class="av-sec-label"><span>Counter Explode Amount</span><span class="val" id="av-val-cexp">100%</span></div>
+          <input type="range" id="av-cexp-slider" min="20" max="130" step="5" value="100">
+        </div>
+
+        <div>
+          <div class="av-sec-label"><span>Focus Division (A–E)</span></div>
+          <div class="av-chip-grid five" id="av-div-grid">
+            <button class="av-chip" data-av-div="0">A</button>
+            <button class="av-chip" data-av-div="1">B</button>
+            <button class="av-chip" data-av-div="2">C</button>
+            <button class="av-chip" data-av-div="3">D</button>
+            <button class="av-chip" data-av-div="4">E</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="av-sec-label"><span>Table / Sample Drawers (01–05)</span></div>
+          <div class="av-chip-grid five" id="av-drw-grid">
+            <button class="av-chip" data-av-drw="0" title="01 · Stationery (Cards &amp; Quotes) / Print Tray">01</button>
+            <button class="av-chip" data-av-drw="1" title="02 · Brand Kit (Identity Pack) / Sign Tray">02</button>
+            <button class="av-chip" data-av-drw="2" title="03 · Portfolio (Studio Folio) / Craft Tray">03</button>
+            <button class="av-chip" data-av-drw="3" title="04 · Blueprints (Site Drawings) / Finish Tray">04</button>
+            <button class="av-chip" data-av-drw="4" title="05 · Dispatch (Job Sheets) / Build Tray">05</button>
+          </div>
+          <p class="av-mini-note" style="margin:5px 0 0;font-size:10px;opacity:.78">01 Stationery · 02 Brand Kit · 03 Portfolio · 04 Blueprints · 05 Dispatch</p>
+          <button class="av-chip" id="av-drw-all" style="width:100%;margin-top:6px">Open / Close All Drawers</button>
+        </div>
+
+        <div>
+          <div class="av-sec-label"><span>Effects, Tablet &amp; Reset</span></div>
+          <div class="av-chip-grid two">
+            <button class="av-chip" id="av-neon-btn">⚡ Neon Toggle</button>
+            <button class="av-chip" id="av-disco-btn">🪩 Disco Toggle</button>
+          </div>
+          <button class="av-chip" id="av-tablet-cam" style="width:100%;margin-top:6px">📱 Zoom Counter 3D Tablet</button>
+          <button class="av-chip" id="av-reset-btn" style="width:100%;margin-top:5px">↺ Reset Hero Camera</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <dialog id="modal">
+    <button id="close">✕</button>
+    <span class="eyebrow">LET’S MAKE SOMETHING EXTRAORDINARY</span>
+    <h2>Your next big idea<br>starts here.</h2>
+    <form id="projectForm">
+      <label>Your name<input name="name" required placeholder="Name / company"></label>
+      <label>What are you imagining?<textarea name="message" required placeholder="Tell us about your project, space, timeline and budget…"></textarea></label>
+      <button class="explore">Save project brief <span>↓</span></button>
+      <p>Your brief downloads locally. No information is sent to a server.</p>
+    </form>
+  </dialog>
+
+  <script type="module" src="app.js?v=owl-cgi-07"></script>
+</body>
+</html>
